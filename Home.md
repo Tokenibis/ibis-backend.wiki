@@ -28,3 +28,9 @@ The Ibis-agnostic user logic is contained in a seperate application. In the futu
 ### Ibis
 
 This is the main application that contains all information and logic related to the actual Ibis app. The most important point here is that it "hooks on to" the User application through the ibis.IbisUser model, which has a one-to-one primary key mapping with user.User. Thus, IbisUser is roughly and instance of User that the other Ibis models can reference without having to go outside the application.
+
+## Database
+
+An automatically-generated visualization of the full Django model is show below
+
+![image](https://user-images.githubusercontent.com/26100246/56867195-e25d6980-699f-11e9-8cc7-f0f1461901b8.png)
